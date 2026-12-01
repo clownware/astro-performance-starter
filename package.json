@@ -121,7 +121,7 @@
     "@vitest/coverage-v8": "^4.1.12",
     "astro": "^7.4.1",
     "changelogen": "^0.6.2",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "gray-matter": "^4.0.3",
     "husky": "^9.1.7",
     "jsdom": "^30.1.3",
